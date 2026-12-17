@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="compressed_cache" path="compressed/" />
+    <cache-path name="preview_cache" path="previews/" />
+    <files-path name="compressed_files" path="compressed/" />
+    <files-path name="preview_files" path="previews/" />
+</paths>
