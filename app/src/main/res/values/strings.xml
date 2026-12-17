@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">CoreCompress</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">Fast &amp; High-Quality Video Compressor</string>
+    <string name="action_select_video">Select Video</string>
+    <string name="action_browse_files">Browse Files</string>
+    <string name="label_total_saved">Total Saved</string>
+    <string name="label_recent_compressions">Recent Compressions</string>
+    <string name="empty_history_title">Ready to Shrink Videos</string>
+    <string name="empty_history_subtitle">Pick any video from your gallery or folders to shrink its size while keeping clear visual quality.</string>
+
+    <!-- Select Resolution & Quality Screen -->
+    <string name="title_select_resolution_quality">Select Resolution &amp; Quality</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_compression_help">Compression guide and help</string>
+    <string name="cd_play_original_video">Preview original video</string>
+    <string name="label_output_file_name">Output file name</string>
+    <string name="label_copy_metadata">Copy Metadata</string>
+    <string name="tooltip_copy_metadata">Keeps original video details such as date and orientation in the compressed file.</string>
+    <string name="label_remove_audio">Remove Audio</string>
+    <string name="tooltip_remove_audio">Removes sound completely from the video to reduce file size even further.</string>
+    <string name="label_audio_volume">Audio Volume</string>
+    <string name="label_original_volume_suffix">(Original)</string>
+    <string name="label_muted_suffix">(Muted)</string>
+    <string name="action_reset">Reset</string>
+    <string name="section_codec_quality">Compression Mode &amp; Quality</string>
+    <string name="section_select_resolution">Select resolution</string>
+    <string name="label_original_resolution">Original Resolution</string>
+    <string name="subtitle_original_resolution">Compress at original resolution</string>
+    <string name="label_custom_resolution">Custom Resolution</string>
+    <string name="subtitle_custom_resolution">Tap to choose custom resolution</string>
+    <string name="label_custom_file_size">Custom File Size</string>
+    <string name="subtitle_custom_file_size">Set exact target size in MB</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_compress">Compress</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_custom_resolution_title">Custom Resolution</string>
+    <string name="dialog_custom_file_size_title">Custom File Size (MB)</string>
+    <string name="dialog_help_title">How Video Compression Works</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <!-- Processing Screen -->
+    <string name="title_compressing_video">Compressing Video</string>
+    <string name="title_generating_preview">Generating 4s Preview</string>
+    <string name="label_eta">Estimated remaining</string>
+    <string name="label_elapsed">Elapsed</string>
+    <string name="action_cancel_compression">Cancel Compression</string>
+
+    <!-- Result Screen -->
+    <string name="title_compression_complete">Compression Complete</string>
+    <string name="title_preview_ready">4s Sample Preview</string>
+    <string name="label_compressed">Compressed</string>
+    <string name="label_original">Original</string>
+    <string name="action_save_to_gallery">Save to Gallery</string>
+    <string name="action_saved_to_gallery">Saved to Gallery</string>
+    <string name="action_share">Share</string>
+    <string name="action_compress_full">Compress Full Video</string>
+    <string name="action_done">Done</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Video Compression</string>
+    <string name="notif_channel_desc">Shows real-time progress while compressing videos</string>
+    <string name="notif_compressing_title">Compressing video…</string>
+</resources>
