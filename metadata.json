@@ -1,0 +1,6 @@
+{
+  "name": "CoreCompress",
+  "description": "Fast, high-efficiency H.265 & H.264 Android video compressor with target file size presets, custom resolution scaling, audio gain control, and instant preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
